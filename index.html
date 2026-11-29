@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce</title>
+    <link  rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="head-div">
+        <img src="./images/Abex-mart.png" alt="">
+        <nav class="head-nav">
+          <ul class="head-ul">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cartegories">Categories</a></li>
+            <li><a href="/shop-all.html">Shop All</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li class="cart">
+              <a href="./cart.html">Cart<i class="fa-solid fa-cart-shopping"></i></a>
+            </li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div id="home">
+        <h2>Welcome To AbexMart-Shop Smart,Live Better</h2>
+        <p>
+          AbexMart! Your one-stop online store for quantity products and where
+          unbeatable prices and effortless shooping make every purchase
+          worthwile. Enjoy easy,convenient and reliable shooping all in one
+          place.
+        </p>
+        <a href="#products-container" class="shop-btn">Shop Now</a>
+        <div class="cart-animation">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </div>
+      </div>
+      <section id="categories">
+        <h2>Explore Our Cartegory:</h2>
+        <p>
+          From trendy fashion to the latest gadgets,your next favourite find is
+          waiting! Explore our amazing collections and discover something you'll
+          love.
+        </p>
+
+        <div class="categories-img">
+          <a href="#"data-category="Fashion">
+            <img src="/images/Abex Blue Fashion Display.png" alt="Fashion" />
+            <p>Fashion</p>
+          </a>
+          <a href="#" data-category="Shoes">
+            <img src="/images/AbexMart Shoes_ Step in Style.png" alt="Shoes" />
+            <p>Shoes</p>
+          </a>
+          <a href="#" data-category="Electronics">
+            <img
+              src="/images/AbexMart Electronics_ Shop Smart, Live Better.png"
+              alt="Electronics"
+            />
+            <p>Electronics</p>
+          </a>
+          <a href="#" data-category="Bags">
+            <img
+              src="/images/AbexMart Stylish Bags Collection.png"
+              alt="Bags"
+            />
+            <p>Bags</p>
+          </a>
+          <a href="#" data-category="Accessories">
+            <img
+              src="/images/AbexMart Jewellery & Accessories Showcase.png"
+              alt="Accesories"
+            />
+            <p>Accessories</p>
+          </a>
+          <a href="#" data-category="Home-Appliances">
+            <img
+              src="/images/AbexMart Smart Home Appliances Banner.png"
+              alt="Home Appliances"
+            />
+            <p>Home Appliances</p>
+          </a>
+        </div>
+      </section>
+      <section id="products-container">
+        <h2 id="category-title"></h2> 
+        <div class="products"></div>
+      </section>
+      <section id="features-container">
+        <h2>Our Top Picks</h2>
+        <p>Handpicked favourites you don't want to miss!</p>
+        <div class="feature-btn">
+          <button class="left-btn"><</button>
+          <button class="right-btn">></button>
+        </div>
+        <div class="features"></div>
+        
+      </section>
+      <div class="product-overlay">
+        <div class="product-details">
+         <button class="close-details">&times;</button>
+
+         <img src="" alt="Product image" class="details-image">
+
+          <div class="details-info">
+           <h2 class="details-title"></h2>
+           <p class="details-price"></p>
+           <p class="details-description"></p>
+
+                <div class="details-size" style="display: none;" >
+                  <label for="product-size">Select Size:</label>
+
+                  <select id="product-size">
+                   <option value="">Choose a size</option>
+                   <option value="S">Small (S)</option>
+                   <option value="M">Medium (M)</option>
+                   <option value="L">Large (L)</option>
+                   <option value="XL">Extra Large (XL)</option>
+                  </select>
+                </div>
+            <div class="details-quantity">
+             <button class="decrease">−</button>
+             <span>1</span>
+             <button class="increase">+</button>
+            </div>
+
+           <button class="details-add-cart"><i class="fa-solid fa-cart-shopping"></i>Add to Cart</button>
+          </div>
+
+        </div>
+      </div>
+      
+      <section id="about">
+        <div class="about-us">
+          <h2>About AbexMart</h2>
+          <p>
+            At AbexMart, shooping is more than just buying things- it's about
+            discovering amazing finds! From stylish fashion pieces to must have
+            gadgets and everyday essentials, as we've got something for
+            everyone.Our goal is to bring you quality products, exciting choices
+            and a smooth shopping experience, all in one place
+          </p>
+          <h3>AbexMart - Great Finds, Great Prices, Just a Click Away!</h3>
+        </div>
+      </section>
+      <div id="faq">
+        <h3>Frequently Asked Questions</h3>
+        <details>
+          <summary>How do i place an order?</summary>
+          <p>
+            Browse our products, select your favourite item and add it to your
+            cart.
+          </p>
+        </details>
+        <details>
+          <summary>How long does delivery take?</summary>
+          <p>Delivery time depends on your location.</p>
+        </details>
+        <details>
+          <summary>Can i cancel my order after placing it?</summary>
+          <p>
+            Yes,you can request an order cancellation before your order has been
+            shipped.
+          </p>
+        </details>
+        <details>
+          <summary>Why choose AbexMart?</summary>
+          <p>Cause we offer affordable prices and best services</p>
+        </details>
+      </div>
+      <div id="contact">
+        <h2>Get in Touch</h2>
+        <p>
+          Have a question or need assistance? We're always happy to hear from
+          you! Reach out to us and let's hear your complain and make your
+          shooping experience even better.
+        </p>
+        <div class="contact-info">
+          <p>Email:ogunsolaalamin001@gmail.com</p>
+          <p>Phone:07045356772</p>
+        </div>
+        <div class="social-links">
+          <p>Join Us On</p>
+          <a href="#" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="#" aria-label="X">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <h3>AbexMart</h3>
+      <p>Great Finds, Great Prices, Just a Click Away</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <p class="copyright">&copy; 2026 AbexMart. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
